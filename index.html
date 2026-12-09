@@ -170,8 +170,8 @@ footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:v
 
 <script>
 // Paste your Google Drive resume links here:
-var RESUME_VIEW = "";
-var RESUME_DOWNLOAD = "";
+var RESUME_VIEW = "resume.pdf";
+var RESUME_DOWNLOAD = "resume.pdf";
 document.querySelectorAll("[data-resume]").forEach(function(a){
   var u = a.dataset.resume === "view" ? RESUME_VIEW : (RESUME_DOWNLOAD || RESUME_VIEW);
   if (u) a.href = u; else a.addEventListener("click", function(e){ e.preventDefault(); });
